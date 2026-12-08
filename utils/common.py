@@ -2,3 +2,5 @@ ENCODING="utf-8"
 CHUNK_SIZE=1024
 CHUNK_OVERLAP=200
 LM_STUDIO_BASE_URL="http://localhost:1234/v1"
+MODEL_NAME="ternary-bonsai-2-9b"
+# MODEL_NAME="neohorse1"

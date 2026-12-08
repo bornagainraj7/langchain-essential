@@ -44,9 +44,10 @@ def get_llm_client(provider: str | None = None, model: str | None = None):
         )
     elif provider == "local":
         model = model or "neohorse1"
+        model_config = config.get(model, {})
         return ChatOpenAI(
-            model=config[model]["model"],
-            temperature=config[model]["temperature"],
+            model=model_config.get("model", model),
+            temperature=model_config.get("temperature", 0.1),
             # max_tokens=config[model]["max_tokens"],
             api_key=os.getenv("LOCAL_API_KEY"),
             base_url=common.LM_STUDIO_BASE_URL,
