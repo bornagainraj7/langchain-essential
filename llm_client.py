@@ -51,6 +51,7 @@ def get_llm_client(provider: str | None = None, model: str | None = None):
             # max_tokens=config[model]["max_tokens"],
             api_key=os.getenv("LOCAL_API_KEY"),
             base_url=common.LM_STUDIO_BASE_URL,
+            # base_url=common.STRATA_BASE_URL,
         )
     else:
         raise ValueError(f"Unsupported provider: {provider}")

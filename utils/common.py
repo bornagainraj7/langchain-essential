@@ -2,5 +2,7 @@ ENCODING="utf-8"
 CHUNK_SIZE=1024
 CHUNK_OVERLAP=200
 LM_STUDIO_BASE_URL="http://localhost:1234/v1"
+STRATA_BASE_URL="http://127.0.0.1:47831/v1"
+STRATA_MODEL_NAME="qwen4-35b-a3b-compact"
 MODEL_NAME="ternary-bonsai-2-9b"
 # MODEL_NAME="neohorse1"
